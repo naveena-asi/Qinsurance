@@ -1,0 +1,38 @@
+{
+  "name": "qinsurance",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "pdf:prd": "md-to-pdf PRD.md --stylesheet .pdf-style.css --pdf-options \"{\\\"format\\\":\\\"A4\\\",\\\"margin\\\":{\\\"top\\\":\\\"20mm\\\",\\\"bottom\\\":\\\"20mm\\\",\\\"left\\\":\\\"15mm\\\",\\\"right\\\":\\\"15mm\\\"},\\\"printBackground\\\":true}\"",
+    "pdf:plan": "md-to-pdf IMPLEMENTATION_PLAN.md --stylesheet .pdf-style.css --pdf-options \"{\\\"format\\\":\\\"A4\\\",\\\"margin\\\":{\\\"top\\\":\\\"20mm\\\",\\\"bottom\\\":\\\"20mm\\\",\\\"left\\\":\\\"15mm\\\",\\\"right\\\":\\\"15mm\\\"},\\\"printBackground\\\":true}\""
+  },
+  "dependencies": {
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "framer-motion": "^11.11.17",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^0.460.0",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^2.5.4",
+    "zustand": "^5.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.20",
+    "md-to-pdf": "^5.2.5",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.14",
+    "tailwindcss-animate": "^1.0.7",
+    "typescript": "^5.6.3"
+  }
+}

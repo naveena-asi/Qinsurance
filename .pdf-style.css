@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+  font-family: 'Inter', -apple-system, Segoe UI, sans-serif;
+  color: #0F172A;
+  font-size: 11pt;
+  line-height: 1.55;
+  background: radial-gradient(1200px 800px at 0% 0%, #F5F3FF 0%, #FFFFFF 50%, #FDF4FF 100%);
+  padding: 36px 44px;
+}
+
+h1, h2, h3, h4 {
+  color: #0F172A;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+h1 {
+  font-size: 28pt;
+  margin-top: 0;
+  padding-bottom: 12px;
+  border-bottom: 3px solid #7C3AED;
+}
+
+h2 {
+  font-size: 18pt;
+  margin-top: 28px;
+  color: #5B21B6;
+}
+
+h3 {
+  font-size: 13pt;
+  margin-top: 20px;
+  color: #6D28D9;
+}
+
+h4 {
+  font-size: 11pt;
+  color: #4C1D95;
+}
+
+p, li { color: #334155; }
+
+strong { color: #0F172A; }
+
+a { color: #7C3AED; text-decoration: none; }
+
+code {
+  background: #EDE9FE;
+  color: #5B21B6;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-family: 'JetBrains Mono', Consolas, monospace;
+  font-size: 9.5pt;
+}
+
+pre {
+  background: #0F172A;
+  color: #E2E8F0;
+  padding: 14px 18px;
+  border-radius: 10px;
+  font-size: 9pt;
+  line-height: 1.45;
+  overflow-x: auto;
+}
+
+pre code { background: transparent; color: inherit; padding: 0; }
+
+blockquote {
+  border-left: 4px solid #A78BFA;
+  background: #F5F3FF;
+  padding: 10px 16px;
+  color: #4C1D95;
+  border-radius: 0 8px 8px 0;
+  margin: 14px 0;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 14px 0;
+  font-size: 10pt;
+  box-shadow: 0 8px 24px rgba(124, 58, 237, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th {
+  background: linear-gradient(90deg, #7C3AED 0%, #A855F7 100%);
+  color: #ffffff;
+  text-align: left;
+  padding: 10px 12px;
+  font-weight: 600;
+}
+
+td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #EDE9FE;
+  background: #ffffff;
+  vertical-align: top;
+}
+
+tr:last-child td { border-bottom: none; }
+tr:nth-child(even) td { background: #FAF9FF; }
+
+hr { border: none; border-top: 1px solid #DDD6FE; margin: 24px 0; }
+
+ul, ol { padding-left: 22px; }
+li { margin: 3px 0; }
